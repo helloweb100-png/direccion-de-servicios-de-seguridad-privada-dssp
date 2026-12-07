@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DSSP SER-SEPRI | Guardias de seguridad privada para fraccionamientos y condominios</title>
+<meta name="description" content="Guardias desarmados y seguridad intramuros para fraccionamientos, condominios y empresas. DSSP SER-SEPRI: personal uniformado, rondines y atención directa por WhatsApp.">
+<meta name="theme-color" content="#060C28">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="DSSP SER-SEPRI">
+<meta property="og:title" content="DSSP SER-SEPRI | Guardias de seguridad privada para fraccionamientos y condominios">
+<meta property="og:description" content="Guardias desarmados y seguridad intramuros para fraccionamientos, condominios y empresas. Personal uniformado, rondines y atención directa por WhatsApp.">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="DSSP SER-SEPRI | Seguridad privada para fraccionamientos y condominios">
+<meta name="twitter:description" content="Guardias desarmados y seguridad intramuros. Cuidamos accesos, calles y espacios comunes.">
+<meta name="twitter:image" content="assets/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "DSSP SER-SEPRI · Dirección de Servicios de Seguridad Privada",
+  "description": "Guardias desarmados y seguridad intramuros, con especialidad en fraccionamientos y condominios. Personal uniformado, rondines y recepción central.",
+  "telephone": "+526645137775",
+  "image": "assets/logo.png",
+  "logo": "assets/logo.png",
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Guardias desarmados", "description": "Presencia profesional que previene sin intimidar: control de accesos, recorridos y trato amable."} },
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Seguridad intramuros", "description": "Vigilancia dentro de edificios, oficinas, comercios y plantas."} },
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Seguridad para fraccionamientos y condominios", "description": "Caseta y control de acceso, rondines por calles y áreas comunes, esquema a la medida de la comunidad."} }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "¿Los guardias portan armas?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nuestro servicio es de guardias desarmados: presencia profesional que previene."} },
+    {"@type": "Question", "name": "¿Dónde brindan el servicio?", "acceptedAnswer": {"@type": "Answer", "text": "Nos especializamos en fraccionamientos y condominios, y también damos seguridad intramuros dentro de instalaciones."} },
+    {"@type": "Question", "name": "¿Cuántos guardias necesito?", "acceptedAnswer": {"@type": "Answer", "text": "Depende del tamaño y de los accesos. Lo definimos contigo."} },
+    {"@type": "Question", "name": "¿Atienden mi zona?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos tu ubicación por WhatsApp y te confirmamos."} },
+    {"@type": "Question", "name": "¿Cómo pido una cotización?", "acceptedAnswer": {"@type": "Answer", "text": "Llena el formulario o escríbenos por WhatsApp; te respondemos para armar tu esquema."} }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<!-- ================= CARGADOR ================= -->
+<div id="cargador" role="status" aria-live="polite" aria-label="Cargando sitio">
+  <div class="c-mitad c-sup"></div>
+  <div class="c-mitad c-inf"></div>
+  <div class="c-radar" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="c-centro">
+    <div class="c-anillo">
+      <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+        <defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5B7CFF"/><stop offset="1" stop-color="#FFC21A"/></linearGradient></defs>
+        <circle cx="60" cy="60" r="54" class="c-pista" pathLength="100"/>
+        <circle cx="60" cy="60" r="54" class="c-prog" id="c-prog" pathLength="100" stroke="url(#gc)"/>
+      </svg>
+      <span class="chip chip-88"><img src="assets/logo.png" width="600" height="598" alt="Escudo DSSP SER-SEPRI"></span>
+    </div>
+    <p class="c-txt mono"><span id="c-txt">VERIFICANDO ACCESOS…</span> <b id="c-num">000%</b></p>
+  </div>
+</div>
+
+<div class="progreso" aria-hidden="true"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="hd" id="hd">
+  <a class="hd-marca" href="#inicio" aria-label="DSSP SER-SEPRI, ir al inicio">
+    <span class="chip chip-40"><img src="assets/logo.png" width="600" height="598" alt=""></span>
+    <span class="hd-nombre"><b>SER-SEPRI</b><small class="mono">DSSP</small></span>
+  </a>
+  <nav class="hd-nav" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#mapa">Fraccionamientos</a>
+    <a href="#presencia">Presencia</a>
+    <a href="#como">Cómo trabajamos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <a class="btn btn-amb btn-sm hd-cta" href="#contacto" data-wa-msg="Hola, vi su página de DSSP SER-SEPRI y quiero cotizar un servicio de seguridad privada.">Cotizar ahora <span class="fl" aria-hidden="true">→</span></a>
+  <button class="hamb" id="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#mapa" style="--i:1">Fraccionamientos</a>
+    <a href="#presencia" style="--i:2">Presencia</a>
+    <a href="#como" style="--i:3">Cómo trabajamos</a>
+    <a href="#contacto" style="--i:4">Contacto</a>
+  </nav>
+  <a class="btn btn-amb menu-cta" style="--i:5" href="#contacto" data-wa-msg="Hola, vi su página de DSSP SER-SEPRI y quiero cotizar un servicio de seguridad privada.">Cotizar ahora <span class="fl" aria-hidden="true">→</span></a>
+</div>
+
+<main id="contenido">
+
+<!-- ================= S1 · HERO ================= -->
+<section class="hero grano spot" id="inicio" aria-labelledby="t-hero">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-grid">
+    <div class="hero-txt">
+      <h1 id="t-hero">
+        <span class="h1-kicker mono hero-item" style="--i:0">Seguridad privada · DSSP SER-SEPRI</span>
+        <span class="h1-main"><span class="w" style="--i:0"><span>Tu</span></span> <span class="w" style="--i:1"><span>perímetro,</span></span> <span class="w" style="--i:2"><span>siempre</span></span> <em><span class="w" style="--i:3"><span>en</span></span> <span class="w" style="--i:4"><span>guardia.</span></span></em></span>
+      </h1>
+      <p class="tipeo mono hero-item" style="--i:3" aria-hidden="true"><span id="tipeo">Guardias desarmados</span><i class="caret"></i></p>
+      <p class="hero-sub hero-item" style="--i:4">Personal uniformado, atento e identificable, y una recepción central que sí te contesta. Cuidamos accesos, calles y espacios comunes para que tú vivas y trabajes con la mente en paz.</p>
+      <div class="hero-cta hero-item" style="--i:5">
+        <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero cuidar el perímetro de mi fraccionamiento, condominio o negocio. ¿Me ayudan con una cotización?">Quiero cuidar mi perímetro <span class="fl" aria-hidden="true">→</span></a>
+        <a class="btn btn-out" href="#mapa">Ver cómo trabajamos <span class="fl" aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+
+    <div class="hero-vis">
+      <div class="radar" aria-hidden="true">
+        <i class="r-anillo"></i><i class="r-anillo"></i><i class="r-anillo"></i><i class="r-anillo"></i>
+        <i class="r-ticks"></i>
+        <i class="r-barrido"></i>
+        <svg class="plano" viewBox="0 0 600 600" focusable="false">
+          <defs>
+            <path id="rp1" d="M90 130 Q90 90 130 90 H470 Q510 90 510 130 V470 Q510 510 470 510 H130 Q90 510 90 470 Z"/>
+            <path id="rp2" d="M90 300 H510 H300 V90 V510 V300 H90"/>
+          </defs>
+          <use href="#rp1" class="muralla"/>
+          <path d="M90 300 H510" class="calle"/>
+          <path d="M300 90 V510" class="calle"/>
+          <rect class="mz" x="120" y="120" width="150" height="150" rx="14"/>
+          <rect class="mz" x="330" y="120" width="150" height="150" rx="14"/>
+          <rect class="mz" x="120" y="330" width="150" height="150" rx="14"/>
+          <rect class="mz" x="330" y="330" width="150" height="150" rx="14"/>
+          <g class="cps">
+            <g transform="translate(300 90)"><circle class="cp-onda" style="--k:0" r="4"/><circle class="cp" r="3.5"/></g>
+            <g transform="translate(510 300)"><circle class="cp-onda" style="--k:1" r="4"/><circle class="cp" r="3.5"/></g>
+            <g transform="translate(300 510)"><circle class="cp-onda" style="--k:2" r="4"/><circle class="cp" r="3.5"/></g>
+            <g transform="translate(90 300)"><circle class="cp-onda" style="--k:3" r="4"/><circle class="cp" r="3.5"/></g>
+          </g>
+          <!-- punto de ronda 1 -->
+          <circle class="d-e" r="2.2" opacity=".25"><animateMotion dur="14s" begin="0s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <circle class="d-e" r="3" opacity=".45"><animateMotion dur="14s" begin="-.3s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <circle class="d-e" r="5"><animateMotion dur="14s" begin="-.6s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <!-- punto de ronda 2 (ámbar) -->
+          <circle class="d-a halo" r="14" opacity=".22"><animateMotion dur="19s" begin="-9.6s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <circle class="d-a" r="2.2" opacity=".3"><animateMotion dur="19s" begin="-9s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <circle class="d-a" r="3" opacity=".5"><animateMotion dur="19s" begin="-9.3s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <circle class="d-a" r="5"><animateMotion dur="19s" begin="-9.6s" repeatCount="indefinite"><mpath href="#rp1"/></animateMotion></circle>
+          <!-- punto de ronda 3 -->
+          <circle class="d-e" r="2.2" opacity=".25"><animateMotion dur="23s" begin="0s" repeatCount="indefinite"><mpath href="#rp2"/></animateMotion></circle>
+          <circle class="d-e" r="3" opacity=".45"><animateMotion dur="23s" begin="-.4s" repeatCount="indefinite"><mpath href="#rp2"/></animateMotion></circle>
+          <circle class="d-e" r="5"><animateMotion dur="23s" begin="-.8s" repeatCount="indefinite"><mpath href="#rp2"/></animateMotion></circle>
+        </svg>
+
+        <div class="escudo">
+          <div class="e-flota"><div class="e-osc"><div class="e-tilt" id="e-tilt">
+            <span class="chip chip-escudo"><img src="assets/logo.png" width="600" height="598" alt="Escudo DSSP SER-SEPRI" fetchpriority="high" decoding="async"></span>
+            <span class="orb orb-1"><i><b></b><b class="b2"></b></i></span>
+            <span class="orb orb-2"><i><b class="bw"></b></i></span>
+          </div></div></div>
+        </div>
+        <span class="etq etq-1 mono">Acceso</span>
+        <span class="etq etq-2 mono">Ronda</span>
+        <span class="etq etq-3 mono">Central</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-ind mono" aria-hidden="true"><i></i>Scroll</div>
+  <div class="marquee mono" aria-hidden="true">
+    <div class="marquee-in">
+      <span>SEGURIDAD PRIVADA ✦ GUARDIAS DESARMADOS ✦ SEGURIDAD INTRAMUROS ✦ FRACCIONAMIENTOS ✦ CONDOMINIOS ✦ </span>
+      <span>SEGURIDAD PRIVADA ✦ GUARDIAS DESARMADOS ✦ SEGURIDAD INTRAMUROS ✦ FRACCIONAMIENTOS ✦ CONDOMINIOS ✦ </span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S2 · MANIFIESTO ================= -->
+<section class="manif" id="filosofia" data-scrub="sticky" aria-labelledby="t-manif">
+  <div class="manif-stage">
+    <p class="eyebrow mono">01 / Filosofía</p>
+    <h2 id="t-manif" class="sr-only">Nuestra filosofía</h2>
+    <p class="manif-txt" id="manif-txt">No vendemos <b class="k">vigilancia</b>. Cuidamos lo que más te importa: la <b class="k">puerta</b> de tu casa, el acceso de tu <b class="k">comunidad</b>, la entrada de tu <b class="k">empresa</b>. Guardias uniformados, <b class="k">presentes</b> y atentos, para que tú te dediques a vivir y a trabajar.</p>
+    <svg class="manif-escudo" viewBox="0 0 200 220" aria-hidden="true" focusable="false">
+      <path d="M100 10 L182 42 V112 C182 162 142 198 100 212 C58 198 18 162 18 112 V42 Z"/>
+      <path d="M100 34 L156 56 V112 C156 146 128 172 100 184 C72 172 44 146 44 112 V56 Z"/>
+      <path d="M100 60 V160 M60 100 H140"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ================= S3 · SERVICIOS ================= -->
+<section class="servicios" id="servicios" data-scrub="sticky" aria-labelledby="t-serv">
+  <div class="srv-stage">
+    <p class="srv-etq mono">Servicios</p>
+    <div class="srv-track">
+
+      <article class="srv-panel" data-i="0">
+        <span class="ghost" aria-hidden="true">01</span>
+        <div class="srv-body">
+          <h2 id="t-serv" class="srv-h2">Tres frentes. <em>Un mismo estándar.</em></h2>
+          <div class="srv-txt" data-reveal>
+            <p class="eyebrow mono">01 · Guardias desarmados</p>
+            <h3>Guardias desarmados</h3>
+            <p>Presencia profesional que previene sin intimidar. Control de accesos, recorridos y trato amable con residentes, visitas y proveedores.</p>
+            <ul class="vin">
+              <li>Uniforme completo con escudo DSSP</li>
+              <li>Control de entradas y salidas</li>
+              <li>Firmes con el riesgo, cordiales con la gente</li>
+            </ul>
+            <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero guardias de seguridad desarmados para mi lugar. ¿Me ayudan con una cotización?">Quiero guardias para mi lugar <span class="fl" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="srv-media spot" data-reveal>
+          <div class="mask"><img src="assets/img/004-whatsapp-image-20261206-005746.jpg" width="900" height="1600" alt="Guardia de seguridad mujer uniformada en el acceso de un lobby moderno" decoding="async" style="object-position:50% 28%"></div>
+        </figure>
+      </article>
+
+      <article class="srv-panel" data-i="1">
+        <span class="ghost" aria-hidden="true">02</span>
+        <div class="srv-body">
+          <div class="srv-txt" data-reveal>
+            <p class="eyebrow mono">02 · Seguridad intramuros</p>
+            <h3>Seguridad intramuros</h3>
+            <p>Vigilancia dentro de tus instalaciones: edificios, oficinas, comercios y plantas. Cada pasillo y cada acceso con alguien atento.</p>
+            <ul class="vin">
+              <li>Recorridos por áreas internas</li>
+              <li>Presencia discreta y profesional</li>
+              <li>Radio de comunicación con la central</li>
+            </ul>
+            <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero seguridad intramuros para mi edificio, oficina o comercio. ¿Me ayudan con una cotización?">Quiero seguridad intramuros <span class="fl" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="srv-media spot" data-reveal>
+          <div class="mask"><img src="assets/img/012-whatsapp-image-20261206-005814.jpg" width="966" height="1288" alt="Guardia de seguridad recorriendo el pasillo de un edificio corporativo" loading="lazy" decoding="async" style="object-position:50% 45%"></div>
+        </figure>
+      </article>
+
+      <article class="srv-panel" data-i="2">
+        <span class="ghost" aria-hidden="true">03</span>
+        <div class="srv-body">
+          <div class="srv-txt" data-reveal>
+            <p class="eyebrow mono">03 · Fraccionamientos y condominios</p>
+            <span class="insignia mono">Nuestra especialidad</span>
+            <h3>Fraccionamientos y condominios</h3>
+            <p>Conocemos el ritmo de una comunidad: accesos, rondas y vecinos. Diseñamos el esquema de guardias con tu comité o administración.</p>
+            <ul class="vin">
+              <li>Caseta y control de acceso</li>
+              <li>Rondines por calles y áreas comunes</li>
+              <li>Esquema a la medida de tu comunidad</li>
+            </ul>
+            <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero proteger mi fraccionamiento o condominio con guardias DSSP SER-SEPRI. ¿Me ayudan con una cotización?">Quiero proteger mi comunidad <span class="fl" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <figure class="srv-media spot" data-reveal>
+          <div class="mask"><img src="assets/img/008-whatsapp-image-20261206-005809.jpg" width="1056" height="1408" alt="Dos guardias uniformados en el acceso de un fraccionamiento con jardín" loading="lazy" decoding="async" style="object-position:50% 30%"></div>
+        </figure>
+      </article>
+
+    </div>
+    <ol class="srv-rail" aria-hidden="true"><li class="on"></li><li></li><li></li></ol>
+  </div>
+</section>
+
+<!-- ================= S4 · MAPA DE RONDA ================= -->
+<section class="mapa" id="mapa" data-scrub="sticky" aria-labelledby="t-mapa">
+  <div class="mapa-stage" data-paso="1">
+    <div class="mapa-head">
+      <p class="eyebrow mono">Fraccionamientos y condominios</p>
+      <h2 id="t-mapa">Así cuidamos <em>tu comunidad.</em></h2>
+    </div>
+
+    <div class="mapa-svgwrap">
+      <svg class="mapa-svg" viewBox="0 0 800 720" role="img" aria-label="Plano ilustrativo de un fraccionamiento con caseta de acceso, rondines por el perímetro, áreas comunes y comunicación con la central">
+        <defs>
+          <path id="perimetro" pathLength="100" d="M116 70 H684 Q720 70 720 106 V614 Q720 650 684 650 H116 Q80 650 80 614 V106 Q80 70 116 70 Z"/>
+          <pattern id="casas" width="18" height="18" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="10" height="10" rx="2" fill="rgba(255,255,255,.22)"/></pattern>
+        </defs>
+        <use href="#perimetro" class="m-peri dib" style="--s:0" pathLength="100"/>
+        <path class="m-via dib" style="--s:.3" pathLength="100" d="M400 650 V120"/>
+        <path class="m-via dib" style="--s:.4" pathLength="100" d="M80 260 H720"/>
+        <path class="m-via dib" style="--s:.5" pathLength="100" d="M80 460 H720"/>
+        <path class="m-via m-fina dib" style="--s:.6" pathLength="100" d="M160 275 H640 V445 H160 Z"/>
+        <path id="perim-ambar" class="m-ambar" d="M116 70 H684 Q720 70 720 106 V614 Q720 650 684 650 H116 Q80 650 80 614 V106 Q80 70 116 70 Z"/>
+        <g class="m-manzanas">
+          <rect x="110" y="100" width="130" height="130" rx="12"/><rect x="255" y="100" width="115" height="130" rx="12"/>
+          <rect x="430" y="100" width="115" height="130" rx="12"/><rect x="570" y="100" width="120" height="130" rx="12"/>
+          <rect x="110" y="290" width="200" height="140" rx="12"/><rect x="490" y="290" width="200" height="140" rx="12"/>
+          <rect x="110" y="490" width="200" height="130" rx="12"/><rect x="490" y="490" width="200" height="130" rx="12"/>
+        </g>
+        <g class="m-verde">
+          <circle class="onda" cx="400" cy="360" r="60"/><circle class="onda o2" cx="400" cy="360" r="60"/>
+          <circle class="v-disco" cx="400" cy="360" r="62"/>
+          <text x="400" y="364" text-anchor="middle">ÁREA COMÚN</text>
+        </g>
+        <g class="m-acceso">
+          <circle class="onda" cx="400" cy="650" r="18"/><circle class="onda o2" cx="400" cy="650" r="18"/>
+          <rect class="n-caseta" x="380" y="636" width="40" height="28" rx="6"/>
+          <text x="400" y="696" text-anchor="middle">ACCESO</text>
+        </g>
+        <g class="m-central">
+          <circle class="onda" cx="700" cy="40" r="14"/><circle class="onda o2" cx="700" cy="40" r="14"/><circle class="onda o3" cx="700" cy="40" r="14"/>
+          <circle class="n-central" cx="700" cy="40" r="12"/>
+          <text x="676" y="45" text-anchor="end">CENTRAL</text>
+          <path class="m-enlace" d="M700 52 V90" />
+        </g>
+        <circle class="m-dot-halo" r="16"><animateMotion dur="16s" repeatCount="indefinite"><mpath href="#perimetro"/></animateMotion></circle>
+        <circle class="m-dot" r="6"><animateMotion dur="16s" repeatCount="indefinite"><mpath href="#perimetro"/></animateMotion></circle>
+      </svg>
+      <p class="mapa-nota mono">Plano ilustrativo</p>
+    </div>
+
+    <ol class="pasos" aria-label="Pasos de la ronda">
+      <li class="paso on" data-i="0">
+        <span class="p-n" aria-hidden="true">01</span>
+        <div class="p-c">
+          <h3>Acceso controlado</h3>
+          <p>Un guardia en caseta recibe, identifica y orienta. Residentes con fluidez, visitas con orden.</p>
+          <div class="paso-foto"><div><img src="assets/img/008-whatsapp-image-20261206-005809.jpg" width="1056" height="1408" alt="Guardias uniformados atendiendo el acceso de un fraccionamiento" loading="lazy" decoding="async" style="object-position:50% 35%"></div></div>
+        </div>
+      </li>
+      <li class="paso" data-i="1">
+        <span class="p-n" aria-hidden="true">02</span>
+        <div class="p-c">
+          <h3>Rondines por tu perímetro</h3>
+          <p>Recorridos a pie o en scooter por calles y bardas. Presencia visible donde más importa.</p>
+          <div class="paso-foto foto-23"><div><img src="assets/img/011-whatsapp-image-20261206-005813.jpg" width="1200" height="1600" alt="Guardia con scooter rotulado SER-SEPRI recorriendo la calle de un fraccionamiento" loading="lazy" decoding="async" style="object-position:100% 40%"></div></div>
+        </div>
+      </li>
+      <li class="paso" data-i="2">
+        <span class="p-n" aria-hidden="true">03</span>
+        <div class="p-c">
+          <h3>Áreas comunes bajo cuidado</h3>
+          <p>Parques, andadores y estacionamientos con ojos atentos, a cualquier hora que tu esquema lo requiera.</p>
+        </div>
+      </li>
+      <li class="paso" data-i="3">
+        <span class="p-n" aria-hidden="true">04</span>
+        <div class="p-c">
+          <h3>Comunicación con la central</h3>
+          <p>Personal con radio de comunicación y una recepción central lista para coordinar.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="mapa-cta">
+      <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero el esquema de rondines, acceso controlado y áreas comunes para mi fraccionamiento. ¿Me ayudan con una cotización?">Quiero este esquema para mi fraccionamiento <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S5 · PRESENCIA · CARRUSEL 3D ================= -->
+<section class="pres" id="presencia" data-scrub aria-labelledby="t-pres">
+  <div class="wrap pres-head" data-reveal>
+    <p class="eyebrow mono">Presencia</p>
+    <h2 id="t-pres">Presencia que <em>se nota.</em></h2>
+    <p class="lead">Rostros reales, uniforme impecable y el escudo DSSP al pecho. Así luce quien cuida tu puerta.</p>
+  </div>
+  <div class="escena" id="escena" aria-label="Carrusel 3D de nuestro personal uniformado">
+    <ul class="ring" id="ring">
+      <li class="tarjeta" style="--i:0"><figure><img src="assets/img/006-whatsapp-image-20261206-005807.jpg" width="900" height="1600" alt="Guardia de pie con polo azul marino, gorra y escudo DSSP" loading="lazy" decoding="async" style="object-position:50% 20%"><figcaption class="mono">Polo + gorra DSSP</figcaption></figure></li>
+      <li class="tarjeta" style="--i:1"><figure><img src="assets/img/007-whatsapp-image-20261206-005808.jpg" width="900" height="1600" alt="Guardia con cinturón de servicio y radio de comunicación" loading="lazy" decoding="async" style="object-position:50% 20%"><figcaption class="mono">Radio en cinturón</figcaption></figure></li>
+      <li class="tarjeta" style="--i:2"><figure><img src="assets/img/010-whatsapp-image-20261206-005812.jpg" width="900" height="1600" alt="Guardia con uniforme verde oscuro" loading="lazy" decoding="async" style="object-position:50% 20%"><figcaption class="mono">Uniforme verde</figcaption></figure></li>
+      <li class="tarjeta" style="--i:3"><figure><img src="assets/img/004-whatsapp-image-20261206-005746.jpg" width="900" height="1600" alt="Guardia mujer uniformada en el acceso de un lobby" loading="lazy" decoding="async" style="object-position:50% 20%"><figcaption class="mono">Acceso de lobby</figcaption></figure></li>
+      <li class="tarjeta" style="--i:4"><figure><img src="assets/img/012-whatsapp-image-20261206-005814.jpg" width="966" height="1288" alt="Guardia en pasillo interior de un edificio" loading="lazy" decoding="async" style="object-position:50% 45%"><figcaption class="mono">Pasillos y áreas internas</figcaption></figure></li>
+    </ul>
+  </div>
+  <div class="wrap pres-cta" data-reveal>
+    <a class="btn btn-cob" href="#contacto" data-wa-msg="Hola, quiero guardias uniformados como los de su página para el acceso de mi lugar. ¿Me ayudan con una cotización?">Quiero guardias así en mi acceso <span class="fl" aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- ================= S6 · PATRULLA ================= -->
+<section class="ronda grano" id="ronda" data-scrub aria-labelledby="t-ronda">
+  <div class="wrap">
+    <div class="ronda-head" data-reveal>
+      <p class="eyebrow mono">Presencia en movimiento</p>
+      <h2 id="t-ronda">Donde hay ronda, <em>hay respeto.</em></h2>
+      <p class="lead">Unidades y rondines rotulados con el escudo SER-SEPRI: una señal clara de que alguien vigila, antes de que pase cualquier cosa.</p>
+    </div>
+    <div class="ronda-panel" data-reveal>
+      <div class="ronda-word" aria-hidden="true"><span>SER-SEPRI</span><span>SER-SEPRI</span><span>SER-SEPRI</span><span>SER-SEPRI</span></div>
+      <div class="unidad">
+        <div class="unidad-in">
+          <img src="assets/img/002-whatsapp-image-20261206-005737.jpg" width="1044" height="506" alt="Unidad blanca y azul rotulada Seguridad Privada con el escudo SER-SEPRI" loading="lazy" decoding="async">
+          <i class="faro"></i>
+          <i class="vel v1"></i><i class="vel v2"></i><i class="vel v3"></i>
+        </div>
+      </div>
+      <div class="camino"></div>
+    </div>
+    <div class="ronda-pie">
+      <ul class="chips mono" aria-label="Elementos ilustrativos">
+        <li style="--d:0s">● Acceso</li><li style="--d:.8s">● Ronda</li><li style="--d:1.6s">● Central</li>
+      </ul>
+      <p class="mono micro">Visual ilustrativo · Rotulación de unidad SER-SEPRI</p>
+    </div>
+    <div class="ronda-cta" data-reveal>
+      <a class="btn btn-amb" href="#contacto" data-wa-msg="Hola, quiero rondines y patrullaje en mi zona. ¿Me ayudan con una cotización?">Quiero rondines en mi zona <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S7 · POR QUÉ · BENTO ================= -->
+<section class="porque" id="por-que" aria-labelledby="t-porque">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="eyebrow mono">Por qué SER-SEPRI</p>
+      <h2 id="t-porque">Seguridad con método. <em>Trato con calidez.</em></h2>
+    </div>
+    <div class="bento">
+      <article class="b b-a" data-reveal style="--d:.05s">
+        <div class="b-in spot" data-tilt>
+          <svg class="mini-plano" viewBox="0 0 200 140" aria-hidden="true" focusable="false">
+            <path class="loop" pathLength="100" d="M16 22 H184 V118 H16 Z"/>
+            <path class="loop l2" pathLength="100" d="M100 22 V118"/>
+            <path class="loop l3" pathLength="100" d="M16 70 H184"/>
+            <circle class="mp-dot" r="4"><animateMotion dur="8s" repeatCount="indefinite" path="M16 22 H184 V118 H16 Z"/></circle>
+          </svg>
+          <p class="mono eyebrow-b">Nuestra especialidad</p>
+          <h3>Especialistas en fraccionamientos y condominios</h3>
+          <p>Accesos, rondas y vecinos: conocemos el ritmo de una comunidad y armamos el esquema con tu comité.</p>
+        </div>
+      </article>
+      <article class="b b-b" data-reveal style="--d:.1s">
+        <div class="b-in spot" data-tilt>
+          <svg class="late" viewBox="0 0 200 220" aria-hidden="true" focusable="false"><path d="M100 10 L182 42 V112 C182 162 142 198 100 212 C58 198 18 162 18 112 V42 Z"/><path d="M100 60 V160 M60 100 H140"/></svg>
+          <h3>Guardias desarmados</h3>
+          <p>Presencia que previene, sin armas de por medio.</p>
+        </div>
+      </article>
+      <article class="b b-c" data-reveal style="--d:.15s">
+        <div class="b-in spot" data-tilt>
+          <img class="b-foto" src="assets/img/010-whatsapp-image-20261206-005812.jpg" width="900" height="1600" alt="Guardia con uniforme verde y escudo DSSP" loading="lazy" decoding="async" style="object-position:50% 18%">
+          <div><h3>Uniforme y escudo</h3>
+          <p>Identificables a primera vista: polo, gorra y escudo DSSP.</p></div>
+        </div>
+      </article>
+      <article class="b b-d" data-reveal style="--d:.1s">
+        <div class="b-in spot" data-tilt>
+          <div class="ondas-r" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+          <h3>Radio de comunicación</h3>
+          <p>Contacto directo con la central, en todo momento del turno.</p>
+        </div>
+      </article>
+      <article class="b b-e" data-reveal style="--d:.15s">
+        <div class="b-in spot" data-tilt>
+          <div class="avatar" aria-hidden="true"><span class="av-cab"></span><span class="av-cuerpo"></span><i class="d1"></i><i class="d2"></i><i class="d3"></i></div>
+          <h3>Recepción central</h3>
+          <p>Una persona real te contesta.</p>
+        </div>
+      </article>
+      <article class="b b-f" data-reveal style="--d:.2s">
+        <div class="b-in spot" data-tilt>
+          <ul class="sw" aria-hidden="true">
+            <li style="--d:0s"><span>Turnos</span><i></i></li>
+            <li style="--d:1.2s"><span>Puntos de control</span><i></i></li>
+            <li style="--d:2.4s"><span>Rondines</span><i></i></li>
+          </ul>
+          <h3>Esquema a tu medida</h3>
+          <p>Lo armamos contigo, no al revés.</p>
+        </div>
+      </article>
+    </div>
+    <div class="porque-cta" data-reveal>
+      <a class="btn btn-cob" href="#contacto" data-wa-msg="Hola, quiero un esquema de seguridad a mi medida: turnos, puntos de control y rondines. ¿Me ayudan con una cotización?">Quiero un esquema a mi medida <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S8 · CÓMO TRABAJAMOS ================= -->
+<section class="como grano" id="como" aria-labelledby="t-como">
+  <div class="wrap como-grid">
+    <div class="como-title" data-reveal>
+      <p class="eyebrow mono">Protocolo</p>
+      <h2 id="t-como">Del primer mensaje a <em>tu primer turno</em></h2>
+      <p class="lead">Cuatro pasos, sin papeleo eterno.</p>
+      <a class="btn btn-amb" href="#contacto" data-wa-msg="Estoy listo para empezar: quiero cotizar seguridad privada para mi lugar. ¿Cuáles son los siguientes pasos?">Estoy listo, empecemos hoy <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+    <ol class="pp-lista" data-scrub="centro">
+      <li class="pp-linea" aria-hidden="true"><i></i></li>
+      <li class="pp on"><span class="pp-nodo" aria-hidden="true"></span><span class="pp-n" aria-hidden="true">01</span><div><h3>Cuéntanos qué cuidas</h3><p>Escríbenos por WhatsApp: tipo de lugar, ubicación y lo que te preocupa.</p></div></li>
+      <li class="pp on"><span class="pp-nodo" aria-hidden="true"></span><span class="pp-n" aria-hidden="true">02</span><div><h3>Armamos tu esquema</h3><p>Definimos contigo guardias, turnos y puntos de vigilancia para tu fraccionamiento, condominio o inmueble.</p></div></li>
+      <li class="pp on"><span class="pp-nodo" aria-hidden="true"></span><span class="pp-n" aria-hidden="true">03</span><div><h3>Asignamos tu equipo</h3><p>Guardias uniformados con el escudo DSSP, listos para presentarse en tu acceso.</p></div></li>
+      <li class="pp on"><span class="pp-nodo" aria-hidden="true"></span><span class="pp-n" aria-hidden="true">04</span><div><h3>Seguimiento cercano</h3><p>Nuestra recepción central te atiende y ajustamos el servicio contigo.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= S9 · RECEPCIÓN CENTRAL ================= -->
+<section class="recep" id="recepcion" aria-labelledby="t-recep">
+  <div class="wrap recep-grid">
+    <div class="collage" data-scrub>
+      <figure class="col-main"><div class="mask"><img src="assets/img/009-whatsapp-image-20261206-005811.jpg" width="1200" height="1600" alt="Integrante de la recepción central sonriendo frente a su laptop" loading="lazy" decoding="async" style="object-position:50% 30%"></div></figure>
+      <figure class="col-peq"><img src="assets/img/005-whatsapp-image-20261206-005805.jpg" width="960" height="1280" alt="Supervisor frente a pantallas de monitoreo" loading="lazy" decoding="async"></figure>
+      <span class="col-chip mono"><i></i>Recepción central</span>
+    </div>
+    <div class="recep-txt" data-reveal>
+      <p class="eyebrow mono">Recepción central</p>
+      <h2 id="t-recep">Del otro lado de tu mensaje <em>hay una persona.</em></h2>
+      <p class="lead">Sin laberintos ni respuestas automáticas eternas. Escríbenos qué quieres cuidar y nuestra recepción central te atiende para armar tu esquema.</p>
+      <a class="btn btn-cob" href="#contacto" data-wa-msg="Hola, estoy listo: quiero hablar con la recepción central para armar mi esquema de seguridad.">Escríbenos, estoy listo <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S10 · FAQ ================= -->
+<section class="faq" id="faq" aria-labelledby="t-faq">
+  <div class="wrap faq-grid">
+    <div class="faq-title" data-reveal>
+      <p class="eyebrow mono">Preguntas frecuentes</p>
+      <h2 id="t-faq">Resolvemos <em>tus dudas</em></h2>
+      <a class="btn btn-cob" href="#contacto" data-wa-msg="Hola, tengo una duda sobre el servicio de seguridad privada y quiero preguntar.">Tengo otra duda, quiero preguntar <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+    <div class="acordeon" data-reveal>
+      <div class="ac-item"><h3><button type="button" class="ac-btn" aria-expanded="false" aria-controls="ac-1" id="ab-1"><span>¿Los guardias portan armas?</span><i aria-hidden="true"></i></button></h3><div class="ac-panel" id="ac-1" role="region" aria-labelledby="ab-1"><div><p>No. Nuestro servicio es de guardias desarmados: presencia profesional que previene.</p></div></div></div>
+      <div class="ac-item"><h3><button type="button" class="ac-btn" aria-expanded="false" aria-controls="ac-2" id="ab-2"><span>¿Dónde brindan el servicio?</span><i aria-hidden="true"></i></button></h3><div class="ac-panel" id="ac-2" role="region" aria-labelledby="ab-2"><div><p>Nos especializamos en fraccionamientos y condominios, y también damos seguridad intramuros dentro de instalaciones.</p></div></div></div>
+      <div class="ac-item"><h3><button type="button" class="ac-btn" aria-expanded="false" aria-controls="ac-3" id="ab-3"><span>¿Cuántos guardias necesito?</span><i aria-hidden="true"></i></button></h3><div class="ac-panel" id="ac-3" role="region" aria-labelledby="ab-3"><div><p>Depende del tamaño y de los accesos. Lo definimos contigo.</p></div></div></div>
+      <div class="ac-item"><h3><button type="button" class="ac-btn" aria-expanded="false" aria-controls="ac-4" id="ab-4"><span>¿Atienden mi zona?</span><i aria-hidden="true"></i></button></h3><div class="ac-panel" id="ac-4" role="region" aria-labelledby="ab-4"><div><p>Escríbenos tu ubicación por WhatsApp y te confirmamos.</p></div></div></div>
+      <div class="ac-item"><h3><button type="button" class="ac-btn" aria-expanded="false" aria-controls="ac-5" id="ab-5"><span>¿Cómo pido una cotización?</span><i aria-hidden="true"></i></button></h3><div class="ac-panel" id="ac-5" role="region" aria-labelledby="ab-5"><div><p>Llena el formulario o escríbenos por WhatsApp; te respondemos para armar tu esquema.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S11 · CONTACTO ================= -->
+<section class="contacto grano" id="contacto" aria-labelledby="t-cont">
+  <div class="cr-fondo" aria-hidden="true">
+    <i class="cr"></i><i class="cr"></i><i class="cr"></i><i class="cr"></i>
+    <i class="pt" style="--x:6%;--t:11s;--d:0s"></i><i class="pt" style="--x:16%;--t:14s;--d:2s"></i><i class="pt" style="--x:27%;--t:12s;--d:5s"></i><i class="pt" style="--x:38%;--t:16s;--d:1s"></i><i class="pt" style="--x:49%;--t:13s;--d:7s"></i>
+    <i class="pt" style="--x:58%;--t:15s;--d:3s"></i><i class="pt" style="--x:69%;--t:11s;--d:6s"></i><i class="pt" style="--x:78%;--t:17s;--d:4s"></i><i class="pt" style="--x:88%;--t:12s;--d:8s"></i><i class="pt" style="--x:95%;--t:14s;--d:2.5s"></i>
+  </div>
+  <div class="wrap cont-grid">
+    <div class="cont-txt" data-reveal>
+      <p class="eyebrow mono">Contacto</p>
+      <h2 id="t-cont">¿Listo para que tu perímetro esté <em>en buenas manos?</em></h2>
+      <p class="lead">Cuéntanos qué quieres cuidar. Te respondemos por WhatsApp para armar tu cotización.</p>
+      <ul class="checks">
+        <li>Respuesta directa por WhatsApp</li>
+        <li>Esquema a tu medida</li>
+        <li>Sin compromiso al preguntar</li>
+      </ul>
+      <a class="btn btn-wa" id="btn-wa-directo" href="#contacto" data-wa-msg="Hola, vi su página y quiero hablar con ustedes sobre seguridad privada.">Hablar ahora por WhatsApp <span class="fl" aria-hidden="true">→</span></a>
+    </div>
+    <div class="cont-form" data-reveal style="--d:.1s">
+      <form class="vidrio spot" id="form" novalidate>
+        <h3 class="f-tit">Pide tu cotización</h3>
+        <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required aria-describedby="e-nombre"><p class="err" id="e-nombre" role="alert"></p></div>
+        <div class="campo"><label for="f-tipo">¿Qué quieres cuidar?</label>
+          <select id="f-tipo" name="tipo" required aria-describedby="e-tipo">
+            <option value="">Elige una opción</option>
+            <option>Fraccionamiento</option><option>Condominio</option><option>Edificio o empresa</option><option>Comercio</option><option>Otro</option>
+          </select><p class="err" id="e-tipo" role="alert"></p></div>
+        <div class="campo"><label for="f-ubi">Ubicación (colonia y ciudad)</label><input id="f-ubi" name="ubicacion" type="text" autocomplete="address-level2" required aria-describedby="e-ubi"><p class="err" id="e-ubi" role="alert"></p></div>
+        <div class="campo"><label for="f-msg">Cuéntanos más <span class="opc">(opcional)</span></label><textarea id="f-msg" name="mensaje" rows="3"></textarea></div>
+        <button class="btn btn-amb btn-bloque" type="submit" id="f-enviar">Quiero mi cotización por WhatsApp <span class="fl" aria-hidden="true">→</span></button>
+        <p class="f-nota" id="f-nota" hidden>¿No se abrió WhatsApp? <a id="f-fallback" href="#contacto" target="_blank" rel="noopener">Ábrelo aquí</a>.</p>
+        <p class="f-aviso" id="f-aviso" hidden>Por ahora el contacto por WhatsApp no está disponible. Vuelve pronto.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= S12 · FOOTER ================= -->
+<footer class="pie grano" data-scrub>
+  <p class="wordmark" aria-hidden="true">SER-SEPRI</p>
+  <div class="wrap pie-fila">
+    <div class="pie-marca">
+      <span class="chip chip-48"><img src="assets/logo.png" width="600" height="598" alt="Escudo DSSP SER-SEPRI" loading="lazy" decoding="async"></span>
+      <p><b>DSSP · Dirección de Servicios de Seguridad Privada </b><span class="mono">(SER-SEPRI)</span></p>
+    </div>
+    <nav class="pie-nav" aria-label="Pie de página">
+      <a href="#servicios">Servicios</a><a href="#mapa">Fraccionamientos</a><a href="#presencia">Presencia</a><a href="#como">Cómo trabajamos</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <p class="pie-tel"><a href="https://wa.me/526645137775" data-tel data-wa-msg="Hola, vi su página y quiero información sobre seguridad privada.">+52 664 513 7775</a></p>
+    <button class="arriba" type="button" id="arriba" aria-label="Volver arriba"><span aria-hidden="true">↑</span></button>
+  </div>
+  <p class="copy mono">© 2026 DSSP SER-SEPRI. Todos los derechos reservados.</p>
+</footer>
+
+<!-- Botón flotante WhatsApp -->
+<div class="wa-flot" id="wa-flot">
+  <a class="wa-btn" id="wa-btn" href="https://wa.me/526645137775?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20informaci%C3%B3n%20sobre%20seguridad%20privada" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="#fff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.04 2a9.93 9.93 0 0 0-8.5 15.1L2 22l5.04-1.32A9.93 9.93 0 1 0 12.04 2"/></svg>
+  </a>
+  <span class="wa-lbl">¿Hablamos?</span>
+</div>
+
+</body>
+</html>
