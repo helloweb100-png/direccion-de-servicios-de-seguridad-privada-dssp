@@ -465,6 +465,12 @@ h1{font:800 var(--h1)/.88 var(--f-tit);letter-spacing:-.005em;text-transform:upp
 .ac-btn[aria-expanded="true"]+*{}
 .ac-item.abierto .ac-panel{grid-template-rows:1fr}
 
+/* ---------- RECLUTAMIENTO ---------- */
+.recluta{background:var(--hielo);padding:96px 0}
+.recluta-grid{display:grid;gap:32px;align-items:center}
+.recluta-txt h2{font-size:clamp(2.2rem,7vw,4.6rem)}
+.recluta-cta .btn{width:100%}
+
 /* ---------- CONTACTO ---------- */
 .contacto{background:var(--navy-prof);padding:96px 0;overflow:hidden}
 .cr-fondo{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
@@ -524,7 +530,7 @@ h1{font:800 var(--h1)/.88 var(--f-tit);letter-spacing:-.005em;text-transform:upp
   .hd-cta{display:inline-flex}
   .hero-cta{flex-direction:row;flex-wrap:wrap}
   .hero-cta .btn{width:auto}
-  .mapa-cta .btn,.como-title .btn,.recep-txt .btn,.faq-title .btn,.ronda-cta .btn,.cont-txt .btn{width:auto}
+  .mapa-cta .btn,.como-title .btn,.recep-txt .btn,.faq-title .btn,.ronda-cta .btn,.cont-txt .btn,.recluta-cta .btn{width:auto}
   .ghost{font-size:13rem}
 }
 
@@ -615,6 +621,9 @@ h1{font:800 var(--h1)/.88 var(--f-tit);letter-spacing:-.005em;text-transform:upp
   .faq-grid{grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:start}
   .faq-title{grid-column:1/5;position:sticky;top:110px}
   .acordeon{grid-column:5/13}
+  .recluta-grid{grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .recluta-txt{grid-column:1/9}
+  .recluta-cta{grid-column:9/13;justify-self:end}
   .cont-grid{grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:center}
   .cont-txt{grid-column:1/7}
   .cont-form{grid-column:8/13}

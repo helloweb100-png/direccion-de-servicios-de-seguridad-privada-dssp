@@ -5,7 +5,7 @@
    ===================================================================== */
 
 /* Número de WhatsApp (formato internacional sin +). Único lugar donde vive. */
-const WHATSAPP_NUMERO = "526645137775";
+const WHATSAPP_NUMERO = "526646510717";
 
 (() => {
   'use strict';
