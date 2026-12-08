@@ -320,6 +320,12 @@ h1{font:800 var(--h1)/.88 var(--f-tit);letter-spacing:-.005em;text-transform:upp
 .motor .mapa-cta{opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .5s,transform .5s}
 .motor .mapa.fin .mapa-cta{opacity:1;pointer-events:auto;transform:none}
 .motor .mapa-cta .btn{min-height:48px;padding:.7em 1.2em;font-size:.9rem}
+/* móvil: las 4 tarjetas de paso se apilan en una sola celda, así la fila mide lo que la más alta
+   y la tarjeta ya no se mete debajo del botón ni se sale de la sección fija */
+@media (max-width:899px){
+  .motor .mapa-stage{grid-template-rows:auto minmax(0,40svh) minmax(min-content,1fr) auto}
+  .motor .paso{position:relative;inset:auto;grid-area:1/1;align-self:start}
+}
 
 /* ---------- PRESENCIA ---------- */
 .pres{background:var(--hielo);padding:96px 0 90px;overflow:clip}
